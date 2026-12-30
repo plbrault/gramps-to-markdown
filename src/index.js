@@ -36,7 +36,7 @@ const options = {
   ...JSON.parse(optionsJSON),
 };
 
-const { addFrontmatter, extraFrontmatterFields, includePrivateData } = options;
+const { addFrontmatter, extraFrontmatterFields, includePrivateData } = options;
 
 console.log('Options used: ', options);
 

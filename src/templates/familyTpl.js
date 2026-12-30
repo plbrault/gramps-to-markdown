@@ -28,7 +28,7 @@ export default (family, mainPerson, { createLink, t }) => {
     }
     const otherEvents = family.events.filter(({ type }) => type !== 'Marriage');
     otherEvents.forEach((event) => {
-      formattedEvents += `\n* ${t(event.type)}: ${eventTpl(event, { t })}`;
+      formattedEvents += `\n* ${t(event.type)}: ${eventTpl(event, { t })}`;
     });
     formattedEvents += '\n';
   }
