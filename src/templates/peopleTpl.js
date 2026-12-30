@@ -1,7 +1,9 @@
 import findPreferredName from './utilities/findPreferredName.js';
 import nameTpl from './nameTpl.js';
 
-export default (people, { createLink, t, language, addFrontmatter, extraFrontmatterFields }) => {
+export default (people, {
+  createLink, t, language, addFrontmatter, extraFrontmatterFields,
+}) => {
   let frontmatter = '';
   if (addFrontmatter) {
     frontmatter += '---\n';
